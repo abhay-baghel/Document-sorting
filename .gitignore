@@ -1,0 +1,10 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Editor / OS
+.cursor/
+.DS_Store
+
+# Accidental HTML dump, not part of the app
+src/helpers/<meta charset="utf-8">.ps1
